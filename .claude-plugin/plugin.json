@@ -1,0 +1,12 @@
+{
+  "name": "rankarrow",
+  "description": "Rank Arrow Claude skills marketplace. One install for every skill pack, from SEO and AEO to ads, web dev, design, video and agency operations.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/rankarrow-claude-skills",
+  "repository": "https://github.com/threadali/rankarrow-claude-skills",
+  "license": "MIT"
+}
