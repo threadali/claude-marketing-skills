@@ -1,6 +1,6 @@
-# Rank Arrow · Claude Skills
+# Rank Arrow · Claude Skills and Agents
 
-Rank Arrow Claude skills marketplace. One install for every skill pack, from SEO and AEO to ads, web dev, design, video and agency operations.
+Rank Arrow Claude skills and agents marketplace. One install for every skill pack, from SEO and AEO to ads, web dev, design, video and agency operations.
 
 Work in progress. Not ready to install yet.
 
