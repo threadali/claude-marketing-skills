@@ -1,12 +1,13 @@
 {
   "name": "rankarrow",
-  "description": "Rank Arrow Claude skills and agents marketplace. One install for every skill pack, from SEO and AEO to ads, web dev, design, video and agency operations.",
-  "version": "0.1.0",
+  "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels and a 90 day marketing plan, plus one marketplace for every Rank Arrow pack.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/rankarrow-claude-skills",
   "repository": "https://github.com/threadali/rankarrow-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["claude skills", "claude code plugin", "marketing skills", "marketing audit", "marketing plan", "marketing strategy", "seo", "digital marketing", "agent skills", "subagents"]
 }

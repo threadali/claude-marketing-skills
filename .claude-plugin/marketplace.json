@@ -4,5 +4,163 @@
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
-  "plugins": []
+  "metadata": {
+    "description": "Claude skills and agents for SEO, AEO, ads, CRO, copywriting, email, social, video, PR, analytics, sales, web dev, design, performance and security by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "rankarrow",
+      "source": "./",
+      "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels and a 90 day marketing plan.",
+      "author": { "name": "Ali Sheikh", "url": "https://rankarrow.com" },
+      "homepage": "https://github.com/threadali/rankarrow-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["marketing audit", "marketing plan", "marketing strategy", "skill finder", "business context"]
+    },
+    {
+      "name": "page-one-seo",
+      "source": { "source": "github", "repo": "threadali/page-one-seo-claude-skills" },
+      "description": "Get to page one with Claude SEO skills and agents for technical audits, content briefs, topic clusters, schema, local SEO and reporting.",
+      "homepage": "https://github.com/threadali/page-one-seo-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["seo", "technical seo", "site audit", "keyword research", "local seo"]
+    },
+    {
+      "name": "answerable-aeo",
+      "source": { "source": "github", "repo": "threadali/answerable-aeo-claude-skills" },
+      "description": "Become the answer ChatGPT, Perplexity and Google AI give with Claude AEO skills and agents for answer engine optimization, AI search visibility, citations and entity building.",
+      "homepage": "https://github.com/threadali/answerable-aeo-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["aeo", "answer engine optimization", "geo", "ai search", "ai citations"]
+    },
+    {
+      "name": "click-magnet-ads",
+      "source": { "source": "github", "repo": "threadali/click-magnet-ads-claude-skills" },
+      "description": "Run ads people click with Claude ads skills and agents for Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking and reporting.",
+      "homepage": "https://github.com/threadali/click-magnet-ads-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["google ads", "meta ads", "ppc", "ad copy", "paid ads"]
+    },
+    {
+      "name": "converted-cro",
+      "source": { "source": "github", "repo": "threadali/converted-cro-claude-skills" },
+      "description": "Turn visitors into customers with Claude CRO skills and agents for landing pages, A/B tests, trust signals, forms and checkout fixes.",
+      "homepage": "https://github.com/threadali/converted-cro-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["cro", "conversion rate optimization", "landing pages", "ab testing"]
+    },
+    {
+      "name": "human-touch-copywriting",
+      "source": { "source": "github", "repo": "threadali/human-touch-copywriting-claude-skills" },
+      "description": "Write copy that sounds like a person with Claude copywriting skills and agents for brand voice, messaging, landing pages and removing AI slop.",
+      "homepage": "https://github.com/threadali/human-touch-copywriting-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["copywriting", "brand voice", "humanizer", "ai writing"]
+    },
+    {
+      "name": "inbox-ready-email",
+      "source": { "source": "github", "repo": "threadali/inbox-ready-email-claude-skills" },
+      "description": "Land in the inbox with Claude email marketing skills and agents for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.",
+      "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["email marketing", "deliverability", "newsletters", "lifecycle email"]
+    },
+    {
+      "name": "feed-worthy-social",
+      "source": { "source": "github", "repo": "threadali/feed-worthy-social-claude-skills" },
+      "description": "Post things people stop for with Claude social media skills and agents for LinkedIn, X, Facebook and Reddit posts that sound human.",
+      "homepage": "https://github.com/threadali/feed-worthy-social-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["social media", "linkedin", "reddit", "social posts"]
+    },
+    {
+      "name": "scroll-stopper-video",
+      "source": { "source": "github", "repo": "threadali/scroll-stopper-video-claude-skills" },
+      "description": "Make short videos that stop the scroll with Claude video skills and agents for scripts, storyboards, animated explainers, captions and YouTube SEO.",
+      "homepage": "https://github.com/threadali/scroll-stopper-video-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["short video", "video scripts", "youtube seo", "storyboards"]
+    },
+    {
+      "name": "press-worthy-pr",
+      "source": { "source": "github", "repo": "threadali/press-worthy-pr-claude-skills" },
+      "description": "Earn press and links with Claude digital PR skills and agents for story angles, journalist outreach and link earning campaigns.",
+      "homepage": "https://github.com/threadali/press-worthy-pr-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["digital pr", "journalist outreach", "link building", "press"]
+    },
+    {
+      "name": "measured-analytics",
+      "source": { "source": "github", "repo": "threadali/measured-analytics-claude-skills" },
+      "description": "Measure what matters with Claude analytics skills and agents for GA4, tag setup, UTM rules, conversion tracking and dashboards.",
+      "homepage": "https://github.com/threadali/measured-analytics-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["analytics", "ga4", "conversion tracking", "utm", "dashboards"]
+    },
+    {
+      "name": "pipeline-full-sales",
+      "source": { "source": "github", "repo": "threadali/pipeline-full-sales-claude-skills" },
+      "description": "Keep your pipeline full with Claude sales skills and agents for prospecting, outreach, discovery calls and proposals.",
+      "homepage": "https://github.com/threadali/pipeline-full-sales-claude-skills",
+      "license": "MIT",
+      "category": "sales",
+      "keywords": ["sales", "prospecting", "cold outreach", "proposals"]
+    },
+    {
+      "name": "seo-agency-autopilot",
+      "source": { "source": "github", "repo": "threadali/seo-agency-autopilot-claude-skills" },
+      "description": "Automate your SEO agency with Claude skills and agents for client intake, proposals, onboarding, delivery pipelines and client reporting.",
+      "homepage": "https://github.com/threadali/seo-agency-autopilot-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["seo agency", "agency automation", "client reporting", "client onboarding"]
+    },
+    {
+      "name": "ship-it-webdev",
+      "source": { "source": "github", "repo": "threadali/ship-it-webdev-claude-skills" },
+      "description": "Ship websites and apps faster with Claude web dev skills and agents for planning, building, code review, testing, debugging and safe releases.",
+      "homepage": "https://github.com/threadali/ship-it-webdev-claude-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["web development", "code review", "testing", "debugging"]
+    },
+    {
+      "name": "pixel-perfect-design",
+      "source": { "source": "github", "repo": "threadali/pixel-perfect-design-claude-skills" },
+      "description": "Design interfaces that look hand made with Claude design skills and agents for UI, UX, design systems, accessibility and diagrams.",
+      "homepage": "https://github.com/threadali/pixel-perfect-design-claude-skills",
+      "license": "MIT",
+      "category": "design",
+      "keywords": ["ui design", "ux", "design systems", "accessibility"]
+    },
+    {
+      "name": "fast-lane-performance",
+      "source": { "source": "github", "repo": "threadali/fast-lane-performance-claude-skills" },
+      "description": "Make sites fast with Claude web performance skills and agents for Core Web Vitals, images, caching and page speed fixes.",
+      "homepage": "https://github.com/threadali/fast-lane-performance-claude-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["web performance", "core web vitals", "page speed"]
+    },
+    {
+      "name": "locked-down-security",
+      "source": { "source": "github", "repo": "threadali/locked-down-security-claude-skills" },
+      "description": "Keep sites and apps locked down with Claude security skills and agents for hardening, security headers, WordPress and app security and fixing scanner findings.",
+      "homepage": "https://github.com/threadali/locked-down-security-claude-skills",
+      "license": "MIT",
+      "category": "security",
+      "keywords": ["web security", "security headers", "wordpress security", "hardening"]
+    }
+  ]
 }
