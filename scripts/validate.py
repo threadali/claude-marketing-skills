@@ -26,11 +26,11 @@ def frontmatter(path):
     """Return the frontmatter as a dict of top-level keys, plus the body."""
     text = read(path)
     if not text.startswith("---\n"):
-        fail(f"{path.relative_to(ROOT)}: no frontmatter")
+        fail(f"{path.relative_to(ROOT).as_posix()}: no frontmatter")
         return {}, text
     end = text.find("\n---", 4)
     if end == -1:
-        fail(f"{path.relative_to(ROOT)}: frontmatter is not closed")
+        fail(f"{path.relative_to(ROOT).as_posix()}: frontmatter is not closed")
         return {}, text
     meta = {}
     for line in text[4:end].splitlines():
@@ -130,7 +130,7 @@ def check_links():
             if re.match(r"^(https?:|mailto:|#)", target):
                 continue
             if not (path.parent / target.split("#")[0]).exists():
-                fail(f"{path.relative_to(ROOT)}: broken link {target}")
+                fail(f"{path.relative_to(ROOT).as_posix()}: broken link {target}")
 
 
 def prose_lines(text):
@@ -158,7 +158,7 @@ def check_copy():
             continue  # example output is shown as produced
         for n, line in enumerate(prose_lines(read(path)), 1):
             if re.search(r"[:;\u2014\u2013]| - ", line):
-                fail(f"{path.relative_to(ROOT)}: punctuation to reword in: {line.strip()[:70]}")
+                fail(f"{path.relative_to(ROOT).as_posix()}: punctuation to reword in: {line.strip()[:70]}")
 
 
 def check_private():
