@@ -21,7 +21,7 @@ I run a dental clinic in Austin and want more booked appointments from my websit
 
 **How I chose the order:** fix your tracking and your booking page before you spend effort bringing in more traffic. Paid ads (`click-magnet-ads`) come later, once the page turns visitors into bookings. If the audit finds you can't track calls or bookings, the `measured-analytics` pack gets added before step 2. After that, `inbox-ready-email` handles review requests and recall reminders, which bring patients back.
 
-To install a pack, first add the marketplace once: `/plugin marketplace add threadali/rankarrow-claude-skills`. This list is a suggestion, and I won't install or start anything until you confirm.
+To install a pack, first add the marketplace once: `/plugin marketplace add threadali/claude-marketing-skills`. This list is a suggestion, and I won't install or start anything until you confirm.
 
 **To start step 0, I need three things:**
 1. **Your website address.** The audit runs on your live site.

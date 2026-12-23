@@ -3,7 +3,7 @@
 Every pack is a Claude Code plugin in the `rankarrow` marketplace. Add the marketplace once, then install the packs you need.
 
 ```
-/plugin marketplace add threadali/rankarrow-claude-skills
+/plugin marketplace add threadali/claude-marketing-skills
 ```
 
 Each pack has a lead agent or a set of skills. After install, ask in plain words and Claude picks the skill. Run `/plugin` to see what a pack holds.
