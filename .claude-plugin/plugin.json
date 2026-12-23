@@ -1,7 +1,7 @@
 {
   "name": "rankarrow",
-  "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels and a 90 day marketing plan, plus one marketplace for every Rank Arrow pack.",
-  "version": "0.2.0",
+  "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels, a 90 day marketing plan and a weekly review, plus one marketplace for every Rank Arrow pack.",
+  "version": "0.3.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"

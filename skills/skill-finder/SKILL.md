@@ -45,6 +45,7 @@ Fill a gap with a sensible default and say which default you took. Ask only when
 | A faster site, Core Web Vitals | `fast-lane-performance` |
 | A hardened site or app, scanner findings fixed | `locked-down-security` |
 | A plan or a check across all of the above | this pack, `marketing-plan` or `marketing-audit` |
+| To know how marketing went this week and what to do next | this pack, `weekly-review` |
 
 Every pack installs the same way. Add the marketplace once with `/plugin marketplace add threadali/rankarrow-claude-skills`, then run `/plugin install` followed by the pack name and `@rankarrow`, for example `/plugin install page-one-seo@rankarrow`. This table is enough to answer. Open `references/packs.md` only when the person asks what a pack covers in detail.
 

@@ -11,7 +11,7 @@
     {
       "name": "rankarrow",
       "source": "./",
-      "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels and a 90 day marketing plan.",
+      "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels, a 90 day marketing plan and a weekly review.",
       "author": { "name": "Ali Sheikh", "url": "https://rankarrow.com" },
       "homepage": "https://github.com/threadali/rankarrow-claude-skills",
       "license": "MIT",

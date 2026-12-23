@@ -10,7 +10,7 @@ Each pack has a lead agent or a set of skills. After install, ask in plain words
 
 | Pack | What it covers | Install |
 |---|---|---|
-| `rankarrow` | Skill finder, business context file, marketing audit across channels, 90 day marketing plan, marketing lead agent | `/plugin install rankarrow@rankarrow` |
+| `rankarrow` | Skill finder, business context file, marketing audit across channels, 90 day marketing plan, weekly review, marketing lead agent | `/plugin install rankarrow@rankarrow` |
 | `page-one-seo` | Site audits, technical SEO, keyword research, topical maps, content briefs, article writing, schema, local SEO, link building, SEO reporting | `/plugin install page-one-seo@rankarrow` |
 | `answerable-aeo` | Answer engine optimization, AI search visibility, answer blocks, entity building, citation tracking for ChatGPT, Perplexity and Google AI | `/plugin install answerable-aeo@rankarrow` |
 | `click-magnet-ads` | Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking, reporting | `/plugin install click-magnet-ads@rankarrow` |
@@ -38,6 +38,7 @@ These are the skills in this pack. For every other pack, name a skill only when 
 | `business-context` | Write the one context file every other skill reads |
 | `marketing-audit` | Check a business across tracking, site, conversion, traffic and retention |
 | `marketing-plan` | Turn a goal into a 90 day plan across channels |
+| `weekly-review` | Compare the week with the plan and set at most three actions |
 
 ## Keeping packs current
 

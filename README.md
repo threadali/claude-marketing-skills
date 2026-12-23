@@ -50,14 +50,15 @@ Each skill is a plain folder with a `SKILL.md` file, so any agent that reads the
 
 ## What you get
 
-A small core pack that gets the facts straight, finds what is broken, plans the work and points you to the right pack for each part.
+A small core pack that gets the facts straight, finds what is broken, plans the work, points you to the right pack for each part and checks the results every week.
 
 ```mermaid
 flowchart LR
   A[Business context] --> B[Marketing audit]
   B --> C[Marketing plan]
   C --> D[The right pack]
-  D --> B
+  D --> E[Weekly review]
+  E --> C
 ```
 
 | Skill | Ask it to |
@@ -66,6 +67,7 @@ flowchart LR
 | `business-context` | Write your business, offer, customers, voice and numbers into one file every skill reads |
 | `marketing-audit` | Check tracking, site health, conversion, traffic and retention and rank the ten fixes worth doing first |
 | `marketing-plan` | Turn a goal into a 90 day marketing plan sized to your real budget and hours |
+| `weekly-review` | See what moved this week, which work to keep or stop and the three things to do next |
 
 | Agent | Talk to it when |
 |---|---|
