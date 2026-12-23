@@ -9,7 +9,7 @@ metadata:
 
 A plan only pays off when someone checks it. This skill takes the week's numbers, holds them against the plan and ends with a short list of decisions. It should take the person ten minutes to read and act on.
 
-**Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
+**Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The business and the goal, as a number and a date.
