@@ -14,10 +14,10 @@ I run a dental clinic in Austin and want more booked appointments from my websit
 
 | Step | Pack | Skill | Why it comes here | Status |
 |---|---|---|---|---|
-| 0 | Rank Arrow core | `business-context` | Writes down your services, prices, insurance, area and competitors one time, so you don't have to repeat them for every later step. | Installed |
-| 1 | Rank Arrow core | `marketing-audit` | Checks whether calls and bookings are being tracked, finds what is losing you visitors, and lists the ten fixes worth doing first. | Installed |
-| 2 | `converted-cro` | Booking page and form fixes | Gets more of your current visitors to book: tap-to-call buttons, an easy booking form, insurance and pricing info, reviews near the booking button. | `/plugin install converted-cro@rankarrow` |
-| 3 | `page-one-seo` | Local SEO | Brings in new patients: your Google Business Profile, searches like "dentist near me" in Austin, and pages for each service. | `/plugin install page-one-seo@rankarrow` |
+| 0 | 360 Marketing core | `business-context` | Writes down your services, prices, insurance, area and competitors one time, so you don't have to repeat them for every later step. | Installed |
+| 1 | 360 Marketing core | `marketing-audit` | Checks whether calls and bookings are being tracked, finds what is losing you visitors, and lists the ten fixes worth doing first. | Installed |
+| 2 | `converted-cro` | Booking page and form fixes | Gets more of your current visitors to book: tap-to-call buttons, an easy booking form, insurance and pricing info, reviews near the booking button. | `/plugin install converted-cro@360-marketing` |
+| 3 | `page-one-seo` | Local SEO | Brings in new patients: your Google Business Profile, searches like "dentist near me" in Austin, and pages for each service. | `/plugin install page-one-seo@360-marketing` |
 
 **How I chose the order:** fix your tracking and your booking page before you spend effort bringing in more traffic. Paid ads (`click-magnet-ads`) come later, once the page turns visitors into bookings. If the audit finds you can't track calls or bookings, the `measured-analytics` pack gets added before step 2. After that, `inbox-ready-email` handles review requests and recall reminders, which bring patients back.
 

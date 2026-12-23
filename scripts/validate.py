@@ -26,7 +26,7 @@ REPO_OF = {
     "ship-it-webdev": "claude-web-dev",
     "fast-lane-performance": "claude-page-speed",
     "locked-down-security": "claude-website-security",
-    "rankarrow": "claude-marketing-skills",
+    "360-marketing": "claude-marketing-skills",
 }
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -209,9 +209,9 @@ def check_private():
 def check_readme(plugins, skills, agents):
     readme = read(ROOT / "README.md")
     for name in plugins:
-        if name != "rankarrow" and f"threadali/{REPO_OF[name]}" not in readme:
+        if name != "360-marketing" and f"threadali/{REPO_OF[name]}" not in readme:
             fail(f"README.md: no link to the {name} pack")
-        if f"{name}@rankarrow" not in readme:
+        if f"{name}@360-marketing" not in readme:
             fail(f"README.md: no install command for {name}")
     for name in skills + agents:
         if f"`{name}`" not in readme:

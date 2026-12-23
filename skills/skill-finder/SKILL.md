@@ -1,13 +1,13 @@
 ---
 name: skill-finder
-description: Find the right Rank Arrow skill, agent or pack for a job and give the exact install command. Use when asked which skill to use, what skills are available, what to install, where to start with marketing, SEO, ads, content or a website, or when a goal is described without naming a skill, such as "I need more leads", "help me grow my site", "what can you do for my business" or "which Claude skill does this". Also use when one request covers several areas and needs an order of work.
+description: Find the right 360 Marketing skill, agent or pack for a job and give the exact install command. Use when asked which skill to use, what skills are available, what to install, where to start with marketing, SEO, ads, content or a website, or when a goal is described without naming a skill, such as "I need more leads", "help me grow my site", "what can you do for my business" or "which Claude skill does this". Also use when one request covers several areas and needs an order of work.
 metadata:
   version: 1.0.0
 ---
 
 # Skill finder
 
-The Rank Arrow marketplace holds one pack per kind of work. This skill reads what the person wants, picks the pack and the skill that do it, and puts the steps in the order that pays off first. It answers in under a minute so the real work can start.
+The 360 Marketing marketplace holds one pack per kind of work. This skill reads what the person wants, picks the pack and the skill that do it, and puts the steps in the order that pays off first. It answers in under a minute so the real work can start.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -47,7 +47,7 @@ Fill a gap with a sensible default and say which default you took. Ask only when
 | A plan or a check across all of the above | this pack, `marketing-plan` or `marketing-audit` |
 | To know how marketing went this week and what to do next | this pack, `weekly-review` |
 
-Every pack installs the same way. Add the marketplace once with `/plugin marketplace add threadali/claude-marketing-skills`, then run `/plugin install` followed by the pack name and `@rankarrow`, for example `/plugin install page-one-seo@rankarrow`. This table is enough to answer. Open `references/packs.md` only when the person asks what a pack covers in detail.
+Every pack installs the same way. Add the marketplace once with `/plugin marketplace add threadali/claude-marketing-skills`, then run `/plugin install` followed by the pack name and `@360-marketing`, for example `/plugin install page-one-seo@360-marketing`. This table is enough to answer. Open `references/packs.md` only when the person asks what a pack covers in detail.
 
 ## Order when a job spans packs
 1. Measure. Nothing else can be judged without tracking.

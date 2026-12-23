@@ -1,17 +1,17 @@
 {
-  "name": "rankarrow",
+  "name": "360-marketing",
   "owner": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "metadata": {
-    "description": "Claude skills and agents for SEO, AEO, ads, CRO, copywriting, email, social, video, PR, analytics, sales, web dev, design, performance and security by Rank Arrow"
+    "description": "Claude skills and agents for SEO, AEO, ads, CRO, copywriting, email, social, video, PR, analytics, sales, web dev, design, performance and security by Ali Sheikh"
   },
   "plugins": [
     {
-      "name": "rankarrow",
+      "name": "360-marketing",
       "source": "./",
-      "description": "Plan and check your marketing with Claude skills and agents from Rank Arrow. A skill finder, a business context file, a marketing audit across channels, a 90 day marketing plan and a weekly review.",
+      "description": "Plan and check your marketing with Claude skills and agents from Ali Sheikh. A skill finder, a business context file, a marketing audit across channels, a 90 day marketing plan and a weekly review.",
       "author": { "name": "Ali Sheikh", "url": "https://rankarrow.com" },
       "homepage": "https://github.com/threadali/claude-marketing-skills",
       "license": "MIT",

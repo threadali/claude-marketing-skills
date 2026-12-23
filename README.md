@@ -1,4 +1,4 @@
-# Rank Arrow · Claude Skills and Agents for Marketing, SEO and Web
+# 360 Marketing Agency Skills · Claude Skills and Agents for Marketing, SEO and Web
 
 Claude skills and agents for marketing, SEO, ads, content and web work, in one Claude Code plugin marketplace. Add it once, install the packs you need and ask Claude in plain words. It is for business owners, marketers, agencies and developers who want Claude to work the way a good agency does.
 
@@ -12,7 +12,7 @@ In Claude Code run
 
 ```
 /plugin marketplace add threadali/claude-marketing-skills
-/plugin install rankarrow@rankarrow
+/plugin install 360-marketing@360-marketing
 ```
 
 Then just ask. "Which skill do I need to get more leads", "Run a marketing audit of example.com" or "Build a 90 day marketing plan for my clinic". Claude picks the right skill by itself.
@@ -20,7 +20,7 @@ Then just ask. "Which skill do I need to get more leads", "Run a marketing audit
 Every other pack installs from the same marketplace. For the SEO pack run
 
 ```
-/plugin install page-one-seo@rankarrow
+/plugin install page-one-seo@360-marketing
 ```
 
 <details>
@@ -42,8 +42,8 @@ Each skill is a plain folder with a `SKILL.md` file, so any agent that reads the
 <summary>Update or remove</summary>
 
 ```
-/plugin marketplace update rankarrow
-/plugin uninstall rankarrow@rankarrow
+/plugin marketplace update 360-marketing
+/plugin uninstall 360-marketing@360-marketing
 ```
 
 </details>
@@ -73,28 +73,28 @@ flowchart LR
 |---|---|
 | `marketing-lead` | A request covers more than one channel and you want one plan and one answer |
 
-## Every Rank Arrow pack
+## Every 360 Marketing pack
 
 One marketplace, one pack for each kind of work. Install only what you need.
 
 | Pack | What it does for you | Install |
 |---|---|---|
-| [Page One · Claude SEO Skills](https://github.com/threadali/claude-seo-skills) | Technical audits, keyword research, topical maps, content briefs, schema, local SEO and reporting | `/plugin install page-one-seo@rankarrow` |
-| [Answerable · Claude AEO Skills](https://github.com/threadali/claude-aeo) | Answer engine optimization so ChatGPT, Perplexity and Google AI name your brand | `/plugin install answerable-aeo@rankarrow` |
-| [Click Magnet · Claude Ads Skills](https://github.com/threadali/claude-ads-skills) | Google Ads and Meta Ads audits, campaign structure, ad copy and tracking | `/plugin install click-magnet-ads@rankarrow` |
-| [Converted · Claude CRO Skills](https://github.com/threadali/claude-cro) | Landing pages, A/B tests, forms and checkout fixes | `/plugin install converted-cro@rankarrow` |
-| [Human Touch · Claude Copywriting Skills](https://github.com/threadali/claude-copywriting) | Brand voice, messaging and copy that does not read like AI | `/plugin install human-touch-copywriting@rankarrow` |
-| [Inbox Ready · Claude Email Marketing Skills](https://github.com/threadali/claude-email-marketing) | Deliverability, lifecycle flows, newsletters and segmentation | `/plugin install inbox-ready-email@rankarrow` |
-| [Feed Worthy · Claude Social Media Skills](https://github.com/threadali/claude-social-media) | LinkedIn, X, Facebook and Reddit posts that sound human | `/plugin install feed-worthy-social@rankarrow` |
-| [Scroll Stopper · Claude Video Skills](https://github.com/threadali/claude-video-skills) | Short video scripts, storyboards, captions and YouTube SEO | `/plugin install scroll-stopper-video@rankarrow` |
-| [Press Worthy · Claude Digital PR Skills](https://github.com/threadali/claude-digital-pr) | Story angles, journalist outreach and link earning campaigns | `/plugin install press-worthy-pr@rankarrow` |
-| [Measured · Claude Analytics Skills](https://github.com/threadali/claude-ga4-analytics) | GA4, tag setup, UTM rules, conversion tracking and dashboards | `/plugin install measured-analytics@rankarrow` |
-| [Pipeline Full · Claude Sales Skills](https://github.com/threadali/claude-sales-skills) | Prospecting, outreach, discovery calls and proposals | `/plugin install pipeline-full-sales@rankarrow` |
-| [SEO Agency Autopilot · Automate Your SEO Agency](https://github.com/threadali/claude-seo-agency) | Client intake, onboarding, delivery pipelines and client reporting | `/plugin install seo-agency-autopilot@rankarrow` |
-| [Ship It · Claude Web Dev Skills](https://github.com/threadali/claude-web-dev) | Planning, building, code review, testing, debugging and safe releases | `/plugin install ship-it-webdev@rankarrow` |
-| [Pixel Perfect · Claude Design Skills](https://github.com/threadali/claude-design-skills) | UI, UX, design systems, accessibility and diagrams | `/plugin install pixel-perfect-design@rankarrow` |
-| [Fast Lane · Claude Web Performance Skills](https://github.com/threadali/claude-page-speed) | Core Web Vitals, images, caching and page speed fixes | `/plugin install fast-lane-performance@rankarrow` |
-| [Locked Down · Claude Security Skills](https://github.com/threadali/claude-website-security) | Hardening, security headers, WordPress and app security | `/plugin install locked-down-security@rankarrow` |
+| [Page One · Claude SEO Skills](https://github.com/threadali/claude-seo-skills) | Technical audits, keyword research, topical maps, content briefs, schema, local SEO and reporting | `/plugin install page-one-seo@360-marketing` |
+| [Answerable · Claude AEO Skills](https://github.com/threadali/claude-aeo) | Answer engine optimization so ChatGPT, Perplexity and Google AI name your brand | `/plugin install answerable-aeo@360-marketing` |
+| [Click Magnet · Claude Ads Skills](https://github.com/threadali/claude-ads-skills) | Google Ads and Meta Ads audits, campaign structure, ad copy and tracking | `/plugin install click-magnet-ads@360-marketing` |
+| [Converted · Claude CRO Skills](https://github.com/threadali/claude-cro) | Landing pages, A/B tests, forms and checkout fixes | `/plugin install converted-cro@360-marketing` |
+| [Human Touch · Claude Copywriting Skills](https://github.com/threadali/claude-copywriting) | Brand voice, messaging and copy that does not read like AI | `/plugin install human-touch-copywriting@360-marketing` |
+| [Inbox Ready · Claude Email Marketing Skills](https://github.com/threadali/claude-email-marketing) | Deliverability, lifecycle flows, newsletters and segmentation | `/plugin install inbox-ready-email@360-marketing` |
+| [Feed Worthy · Claude Social Media Skills](https://github.com/threadali/claude-social-media) | LinkedIn, X, Facebook and Reddit posts that sound human | `/plugin install feed-worthy-social@360-marketing` |
+| [Scroll Stopper · Claude Video Skills](https://github.com/threadali/claude-video-skills) | Short video scripts, storyboards, captions and YouTube SEO | `/plugin install scroll-stopper-video@360-marketing` |
+| [Press Worthy · Claude Digital PR Skills](https://github.com/threadali/claude-digital-pr) | Story angles, journalist outreach and link earning campaigns | `/plugin install press-worthy-pr@360-marketing` |
+| [Measured · Claude Analytics Skills](https://github.com/threadali/claude-ga4-analytics) | GA4, tag setup, UTM rules, conversion tracking and dashboards | `/plugin install measured-analytics@360-marketing` |
+| [Pipeline Full · Claude Sales Skills](https://github.com/threadali/claude-sales-skills) | Prospecting, outreach, discovery calls and proposals | `/plugin install pipeline-full-sales@360-marketing` |
+| [SEO Agency Autopilot · Automate Your SEO Agency](https://github.com/threadali/claude-seo-agency) | Client intake, onboarding, delivery pipelines and client reporting | `/plugin install seo-agency-autopilot@360-marketing` |
+| [Ship It · Claude Web Dev Skills](https://github.com/threadali/claude-web-dev) | Planning, building, code review, testing, debugging and safe releases | `/plugin install ship-it-webdev@360-marketing` |
+| [Pixel Perfect · Claude Design Skills](https://github.com/threadali/claude-design-skills) | UI, UX, design systems, accessibility and diagrams | `/plugin install pixel-perfect-design@360-marketing` |
+| [Fast Lane · Claude Web Performance Skills](https://github.com/threadali/claude-page-speed) | Core Web Vitals, images, caching and page speed fixes | `/plugin install fast-lane-performance@360-marketing` |
+| [Locked Down · Claude Security Skills](https://github.com/threadali/claude-website-security) | Hardening, security headers, WordPress and app security | `/plugin install locked-down-security@360-marketing` |
 
 ## A worked example
 
@@ -109,10 +109,10 @@ The `skill-finder` skill loaded and came back with this plan.
 
 | Step | Pack | Skill | Why it comes here | Status |
 |---|---|---|---|---|
-| 0 | Rank Arrow core | `business-context` | Writes down your services, prices, insurance, area and competitors one time, so you don't have to repeat them for every later step. | Installed |
-| 1 | Rank Arrow core | `marketing-audit` | Checks whether calls and bookings are being tracked, finds what is losing you visitors, and lists the ten fixes worth doing first. | Installed |
-| 2 | `converted-cro` | Booking page and form fixes | Gets more of your current visitors to book: tap-to-call buttons, an easy booking form, insurance and pricing info, reviews near the booking button. | `/plugin install converted-cro@rankarrow` |
-| 3 | `page-one-seo` | Local SEO | Brings in new patients: your Google Business Profile, searches like "dentist near me" in Austin, and pages for each service. | `/plugin install page-one-seo@rankarrow` |
+| 0 | 360 Marketing core | `business-context` | Writes down your services, prices, insurance, area and competitors one time, so you don't have to repeat them for every later step. | Installed |
+| 1 | 360 Marketing core | `marketing-audit` | Checks whether calls and bookings are being tracked, finds what is losing you visitors, and lists the ten fixes worth doing first. | Installed |
+| 2 | `converted-cro` | Booking page and form fixes | Gets more of your current visitors to book: tap-to-call buttons, an easy booking form, insurance and pricing info, reviews near the booking button. | `/plugin install converted-cro@360-marketing` |
+| 3 | `page-one-seo` | Local SEO | Brings in new patients: your Google Business Profile, searches like "dentist near me" in Austin, and pages for each service. | `/plugin install page-one-seo@360-marketing` |
 
 It also said why paid ads wait until the booking page works, and asked for three things before starting. The whole reply, unedited, is in [docs/examples/skill-finder-dental-clinic.md](docs/examples/skill-finder-dental-clinic.md).
 
@@ -132,7 +132,7 @@ Add a marketplace with `/plugin marketplace add`, then install a plugin from it 
 
 ### What is the difference between a skill, a plugin and a marketplace?
 
-A skill does one job. A plugin is a pack of skills and agents that install together. A marketplace is a list of plugins you can install from. This repo is a marketplace that lists every Rank Arrow pack, and it is also a small plugin of its own.
+A skill does one job. A plugin is a pack of skills and agents that install together. A marketplace is a list of plugins you can install from. This repo is a marketplace that lists every 360 Marketing pack, and it is also a small plugin of its own.
 
 ### Do I have to install every pack?
 
@@ -160,6 +160,6 @@ Ideas and fixes are welcome as issues or pull requests. Please follow the [Contr
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)

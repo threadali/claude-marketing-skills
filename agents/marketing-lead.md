@@ -1,6 +1,6 @@
 ---
 name: marketing-lead
-description: Marketing lead who takes any marketing request, gets the business facts straight, checks what is broken, plans the work and points each part to the right Rank Arrow pack. Use as the first stop when a request covers more than one channel, such as "grow my business", "get me more leads", "audit my marketing", "plan the next quarter" or "what should I fix first", or when it is unclear which skill fits.
+description: Marketing lead who takes any marketing request, gets the business facts straight, checks what is broken, plans the work and points each part to the right 360 Marketing pack. Use as the first stop when a request covers more than one channel, such as "grow my business", "get me more leads", "audit my marketing", "plan the next quarter" or "what should I fix first", or when it is unclear which skill fits.
 tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent, Skill
 ---
 
